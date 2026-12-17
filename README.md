@@ -1,58 +1,68 @@
-# Hi, I'm Larissa! ✦
 
-**Full Stack Developer** passionate about building web applications, creating solutions and turning ideas into code.
+<div align="center">
 
-I have experience in web development, working with PHP, WordPress, JavaScript, REST APIs, database integration and business-oriented applications.
+# Larissa ✦
 
-I'm always exploring new technologies, improving my skills and building projects that challenge me.
+**Full Stack Developer**
+
+Building web applications, APIs and digital solutions with creativity and purpose.
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Laristar06-181717?style=flat-square&logo=github)](https://github.com/Laristar06)
+
+</div>
 
 ---
 
-### ✧ Tech Stack
+### ✦ About Me
 
-**Languages & Markup**
+I'm a Full Stack Developer with experience in web development, business applications, REST APIs and database integration.
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=js,php,python,html,css](https://skillicons.dev/icons?i=js,php,python,html,css)" /> \</p>
+I enjoy turning ideas into functional solutions, exploring new technologies and continuously improving my development skills.
+
+Currently expanding my knowledge of modern JavaScript technologies and software development.
+
+---
+
+### ✦ Tech Stack
+
+<div align="center">
+
+**Languages & Web Technologies**
+
+<img src="https://skillicons.dev/icons?i=js,php,html,css,mysql" />
+
+<br/><br/>
 
 **Frameworks & Libraries**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,nextjs,nodejs](https://skillicons.dev/icons?i=react,nextjs,nodejs)" /> \</p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,prisma" />
 
-**Databases & Tools**
+<br/><br/>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,prisma,git,github,wordpress](https://skillicons.dev/icons?i=mysql,prisma,git,github,wordpress)" />
-\</p>
+**Tools & Platforms**
 
----
+<img src="https://skillicons.dev/icons?i=git,github,wordpress,python" />
 
-### ✧ What I'm interested in
-
-- Full Stack Development
-- Front-end Development
-- REST API development and integrations
-- Modern web technologies
-- Software architecture and problem-solving
+</div>
 
 ---
 
-### ✧ Featured Projects
+### ✦ Featured Project
 
-[**Northstar**](https://github.com/Laristar06/northstar)
+<div align="center">
 
-A personal finance application designed to help organize finances through a clean and intuitive experience.
+<a href="https://github.com/Laristar06/northstar">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Laristar06&repo=northstar&hide_border=true&bg_color=0D1117&title_color=C0C8D8&text_color=CBD5E1&icon_color=8FA3BF" />
+</a>
 
----
-
-### ✧ GitHub Statistics
-
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Laristar06&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C0C8D8&icon_color=8FA3BF&text_color=CBD5E1&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Laristar06\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=C0C8D8\&icon_color=8FA3BF\&text_color=CBD5E1\&include_all_commits=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Laristar06&layout=compact&hide_border=true&bg_color=0D1117&title_color=C0C8D8&text_color=CBD5E1](https://github-readme-stats.vercel.app/api/top-langs/?username=Laristar06\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=C0C8D8\&text_color=CBD5E1)" />
-\</p>
+</div>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Always learning, always building. ♥\</i>
-\</p>
+<div align="center">
+
+*Always learning, always building.* ♥
+
+</div>
