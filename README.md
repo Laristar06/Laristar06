@@ -1,12 +1,6 @@
 
 <div align="center">
-
-# Larissa ✦
-
-**Full Stack Developer | AI Enthusiast**
-
-Building web applications, APIs and intelligent solutions through code and technology.
-
+  <img src="./Larissa Pereira (1).png" width="100%" alt="Larissa - Full Stack Developer"/>
 </div>
 
 ---
